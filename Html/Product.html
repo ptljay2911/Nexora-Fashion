@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | FASHION</title>
+    <link rel="icon" href="../HX/nexora-gold.png">
+    <link rel="stylesheet" href="../Css/Product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER ₹2,499 <span>&#10035</span> NEW SEASON, NEW ENERGY</div>
+      <header class="navbar">
+    <a class="logo" href="../Html/Home.html" class="brand">
+    <img src="../HX/nexora-gold.png" alt="Logo">
+    <div class="Brand-name">
+      <h2>NEXORA<sup>&reg;</sup></span></h2>
+      <span>Men's Collection</span>
+    </div>
+  </a>
+    
+    <nav class="header-main">
+      <a href="Home.html">Home</a>
+      <a href="Product.html">Products</a>
+      <a href="Home.html#about">About</a>
+      <a href="../Html/contact.html">Contact</a>
+    </nav>
+    <div class="header-icons">
+        <a href="Product.html" title="search" id="Search-toggle"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <div class="Search-bar" id="search-box"><input type="text" id="Search-In" placeholder="Search Products..." class="Search-In"></div>
+      <a href="#" title="Account" id="accountToggle"><i class="fa-jelly-fill fa-regular fa-thin fa-circle-user"></i></a>
+      <a href="#" id="cart-link" title="Shopping Bag" aria-label="Open shopping cart"><i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span></a>
+      <a href="#" title="Wishlist"><i class="fa-regular fa-heart"></i></a>
+      
+    </div>
+    <a href="Product.html" class="nav-btn">Shop Now</a>
+  </header>
+  <!-- LOGIN POPUP -->
+<div class="login-overlay" id="loginPopup">
+  <div class="login-box">
+    <button class="close-login" id="closeLogin">&#10007</button>
+    <h2>NEXORA</h2>
+      <p class="login-subtitle">Welcome Back</p>
+      <h3>Login to Your Account</h3>
+      <form id="loginForm">
+        <input type="email"
+                placeholder="Enter Email Address"
+                required>
+        <input type="password"
+                placeholder="Enter Password" autocomplete="on"
+                required>
+                <button type="submit" class="login-btn"> LOGIN</button>
+      </form>
+      <p class="signup-text">Don't have an account?<a href="#" id="showSignup">Sign Up</a></p>
+    </div>
+  </div>
+<!--Product Section-->
+  <div class="Product">
+    <div class="section-title" id="Shirts"><h1>Shirts</h1></div>
+    <section class="Shirts">
+      <div class="product-card" onclick="openProduct(0)"
+         data-description="A maroon casual shirt with a textured look, spread collar, matching buttons and full sleeves. Pair it with beige trousers.&#10;Colour: Maroon | Sleeves: Full | Pattern: Textured look">
+        <img src="../HX/p1.jpg" alt="Premium Maroon Textured Casual Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Premium Maroon Textured Casual Shirt</h3>
+        <p><span>&#8377;</span>999</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(1)"
+         data-description="A deep wine shirt with contrast white buttons and a chest pocket. Style it with khaki trousers and white sneakers.&#10;Colour: Deep Wine | Sleeves: Full | Pattern: Solid">
+        <img src="../HX/p2.jpg" alt="Premium Deep Wine Pocket Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Premium Deep Wine Pocket Shirt</h3>
+        <p><span>&#8377;</span>899</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(2)"
+         data-description="An ivory shirt with a detailed tile print in brown and rust shades. Wear it with black trousers for a smart look.&#10;Colour: Ivory, Brown and Rust | Sleeves: Full | Pattern: Tile print">
+        <img src="../HX/p3.jpg" alt="Premium Ivory Print Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Premium Ivory Print Shirt</h3>
+        <p><span>&#8377;</span>999</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(3)"
+         data-description="A cream shirt with olive and blue stripes, text details and an open camp collar. A relaxed choice for holidays.&#10;Colour: Cream, Olive and Blue | Sleeves: Half | Pattern: Stripes with text">
+        <img src="../HX/p4.jpg" alt="Premium Olive &amp; Blue Stripe Resort Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Premium Olive &amp; Blue Stripe Resort Shirt</h3>
+        <p><span>&#8377;</span>849</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(4)"
+         data-description="A navy shirt with a colourful print of flowers, leaves and birds. White trousers help the print stand out.&#10;Colour: Navy Multicolour | Sleeves: Full | Pattern: Botanical print">
+        <img src="../HX/p5.jpg" alt="Premium Navy Botanical Print Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Premium Navy Botanical Print Shirt</h3>
+        <p><span>&#8377;</span>949</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(5)"
+         data-description="An off-white shirt with tree, plant and text graphics and an open camp collar. Made for easy casual styling.&#10;Colour: Off-White Multicolour | Sleeves: Half | Pattern: Graphic print">
+        <img src="../HX/p6.jpg" alt="Premium Off-White Explorer Print Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Premium Off-White Explorer Print Shirt</h3>
+        <p><span>&#8377;</span>849</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(6)"
+         data-description="A bold check shirt for a relaxed, stylish look. Pair it with cream or beige trousers.&#10;Colour: Green and Beige | Sleeves: Full | Pattern: Check">
+    <img src="../HX/p7.jpg" alt="Forest Green Check Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Premium Pink Micro-Check Slim Fit</h3>
+    <p><span>&#8377;</span>899</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(7)"
+         data-description="A simple pocket shirt for college, outings or casual workdays. It goes well with off-white trousers.&#10;Colour: Sage Grey | Sleeves: Full | Collar: Button-down | Chest pocket">
+    <img src="../HX/p8.jpg" alt="Sage Grey Pocket Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Premium Olive Green Solid Casual Shirt</h3>
+    <p><span>&#8377;</span>999</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(8)"
+         data-description="A simple black shirt for dinners and evenings out. Pair it with black or grey trousers.&#10;Colour: Black | Pattern: Solid">
+    <img src="../HX/p9.jpg" alt="Black Solid Evening Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Forest Green & Beige Plaid Checked Shirt</h3>
+    <p><span>&#8377;</span>949</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(9)"
+         data-description="An olive check shirt with a relaxed everyday style. Wear it buttoned or open over a plain T-shirt.&#10;Colour: Olive | Pattern: Checks">
+    <img src="../HX/p10.jpg" alt="Olive Check Casual Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Olive Green & Cream Vertical Striped Shirt</h3>
+    <p><span>&#8377;</span>999</p>
+    <button type="button">View Details</button>
+  </div>
+</section>
+<!--T-Shirts-->
+<div class="section-title" id="T-Shirts"><h1>T-Shirts</h1></div>
+    
+    <section class="TShirts">
+      <div class="product-card" onclick="openProduct(10)"
+         data-description="A half-geometric, half-sketch wolf design gives this T-shirt a bold look. Style it with black jeans.&#10;Colour: Charcoal Grey | Neck: Round | Sleeves: Half | Print: Back">
+        <img src="../HX/t1.jpg" alt="Charcoal Wolf Back Print T-Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Charcoal Wolf Back Print T-Shirt</h3>
+        <p><span>&#8377;</span>449</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(11)"
+         data-description="A black and white brush-style print gives this T-shirt a bold, modern look. It has a round neck, half sleeves and a loose-looking fit. Pair it with black pants.">
+        <img src="../HX/t2.jpg" alt="Black & White Abstract Print Oversized T-Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Black & White Abstract Print Oversized T-Shirt</h3>
+        <p><span>&#8377;</span>449</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(12)"
+         data-description="A calm forest design that fades from white to black. Wear it with black bottoms.&#10;Colour: White, Grey and Black | Neck: Round | Sleeves: Half">
+        <img src="../HX/t3.jpg" alt="White Misty Forest Print T-Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>White Misty Forest Print T-Shirt</h3>
+        <p><span>&#8377;</span>649</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(13)"
+         data-description="A city sketch print for a modern streetwear look. Pair it with black cargo pants.&#10;Colour: Beige | Neck: Round | Fit: Loose">
+        <img src="../HX/t4.jpg" alt="Beige City Sketch Oversized T-Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Beige City Sketch Oversized T-Shirt</h3>
+        <p><span>&#8377;</span>699</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(14)"
+         data-description="A grey and black colour-block T-shirt with script lettering on the chest and lower side. It has a round neck and half sleeves. Pair it with black pants or blue jeans.">
+        <img src="../HX/t5.jpeg" alt="Grey V-Neck T-Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Grey & Black Signature Print T-Shirt</h3>
+        <p><span>&#8377;</span>449</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(15)"
+         data-description="A maroon T-shirt with a buttoned Henley neckline. A good choice for a smart casual day.&#10;Colour: Maroon | Neck: Henley">
+        <img src="../HX/t6.jpeg" alt="Maroon Henley T-Shirt">
+        <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+                  onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+                <i class="fa-regular fa-heart"></i>
+            </span>
+        <h3>Olive Green Henley T-Shirt</h3>
+        <p><span>&#8377;</span>599</p>
+        <button>View Details</button>
+    </div>
+    <div class="product-card" onclick="openProduct(16)"
+         data-description="A beige oversized T-shirt with a minimal style. Match it with dark pants and white sneakers.&#10;Colour: Beige | Fit: Oversized">
+    <img src="../HX/t7.png" alt="Beige Oversized Minimal T-Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Beige Oversized Minimal T-Shirt</h3>
+    <p><span>&#8377;</span>599</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(17)"
+         data-description="A black T-shirt with a graphic print that adds character. Keep the rest of the outfit simple.&#10;Colour: Black | Pattern: Graphic print">
+    <img src="../HX/t8.jpg" alt="Black Graphic Print T-Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Graphic Print T-Shirt</h3>
+    <p><span>&#8377;</span>549</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(18)"
+         data-description="A T-shirt with bold colour panels for a lively weekend look. Pair it with plain bottoms.&#10;Colour: Multicolour | Pattern: Colour-block">
+    <img src="../HX/t9.jpg" alt="Colour-Block Casual T-Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Colour-Block Casual T-Shirt</h3>
+    <p><span>&#8377;</span>549</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(19)"
+         data-description="A charcoal polo that is smart and easy to style. Wear it with jeans or chinos.&#10;Colour: Charcoal | Neck: Polo collar">
+    <img src="../HX/t10.jpg" alt="Charcoal Polo T-Shirt">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Charcoal Polo T-Shirt</h3>
+    <p><span>&#8377;</span>649</p>
+    <button type="button">View Details</button>
+  </div>
+</section>
+<!-- Hoodies SECTION -->
+<div class="section-title" id="Hoodies"><h1>Hoodies</h1></div>
+<section class="Hoodies">
+  <div class="product-card" onclick="openProduct(20)"
+         data-description="A striking tiger design made from geometric shapes. Keep the outfit simple with blue or black jeans.&#10;Colour: Black | Sleeves: Full | Print: Multicolour back print">
+    <img src="../HX/h1.jpg" alt="Black Geometric Tiger Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Geometric Tiger Hoodie</h3>
+    <p><span>&#8377;</span>1,499</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(21)"
+         data-description="A varsity-style hoodie with a large 07 design. Wear it with dark pants and sneakers.&#10;Colour: White, Black and Gold | Sleeves: Full | Drawstring hood">
+    <img src="../HX/h2.jpg" alt="White Brooklyn 07 Varsity Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>White Brooklyn 07 Varsity Hoodie</h3>
+    <p><span>&#8377;</span>1,599</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(22)"
+         data-description="A colourful futuristic cat design for a bold street style. It looks good with jeans.&#10;Colour: Black | Sleeves: Full | Print: Back and sleeve">
+    <img src="../HX/h3.jpg" alt="Black Neon Cyber Cat Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Neon Cyber Cat Hoodie</h3>
+    <p><span>&#8377;</span>1,699</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(23)"
+         data-description="A modern geometric hoodie for casual days. Match it with black pants.&#10;Colour: Black to Grey | Sleeves: Full | Front pocket">
+    <img src="../HX/h4.jpg" alt="Grey Geometric Pattern Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Grey Geometric Pattern Hoodie</h3>
+    <p><span>&#8377;</span>1,799</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(24)"
+         data-description="An black pullover hoodie for relaxed days. It pairs well with black or beige pants.&#10;Colour: Black | Style: Pullover">
+    <img src="../HX/h5.jpg" alt="Olive Green Pullover Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Pullover Hoodie</h3>
+    <p><span>&#8377;</span>1,399</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(25)"
+         data-description="A maroon hoodie that adds rich colour to a casual outfit. Wear it with dark jeans.&#10;Colour: Maroon | Style: Hoodie">
+    <img src="../HX/h6.jpg" alt="Black Oversized Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Oversized Hoodie</h3>
+    <p><span>&#8377;</span>1,399</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(26)"
+         data-description="A clean off-white hoodie with a simple look. Style it with blue jeans and sneakers.&#10;Colour: White | Style: bold blue light">
+    <img src="../HX/h7.jpg" alt="White pullover Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Pullover Hoodie</h3>
+    <p><span>&#8377;</span>1,499</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(27)"
+         data-description="A black hoodie with a graphic print for a bold casual style. Keep your bottoms plain.&#10;Colour: Black | Pattern: Graphic print">
+    <img src="../HX/h8.jpg" alt="Black Graphic Print Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Graphic Print Hoodie</h3>
+    <p><span>&#8377;</span>1,599</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(28)"
+         data-description="white pullover hoodie featuring an FC Barcelona crest, a Nike swoosh, and a black Spotify logo. You can browse similar fan hoodies">
+    <img src="../HX/h9.jpg" alt="Grey Zip-Up Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>White Pullover Hoodie</h3>
+    <p><span>&#8377;</span>1,599</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(29)"
+         data-description="A hoodie with contrast colour panels and a streetwear feel. Pair it with plain cargo pants.&#10;Colour: Multicolour | Pattern: Colour-block">
+    <img src="../HX/h10.jpg" alt="Colour-Block Streetwear Hoodie">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Colour-Block Streetwear Hoodie</h3>
+    <p><span>&#8377;</span>1,699</p>
+    <button type="button">View Details</button>
+  </div>
+</section>
+
+<!-- Cargo SECTION -->
+<div class="section-title" id="Cargo"><h1>Cargo</h1></div>
+<section class="Cargo">
+  <div class="product-card" onclick="openProduct(30)"
+         data-description="Light-coloured cargo pants with a street style. Wear them with a black T-shirt and white sneakers.&#10;Colour: Light Sage | Fit: Loose straight leg | Drawstring, side flap pockets">
+    <img src="../HX/j1.jpg" alt="Light Sage Multi-Pocket Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Light Sage Multi-Pocket Cargo Pants</h3>
+    <p><span>&#8377;</span>1,199</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(31)"
+         data-description="Contrast stitching gives these pants a sharp workwear look. Pair them with a white T-shirt.&#10;Colour: Black with white stitching | Fit: Straight leg | Side and back pockets">
+    <img src="../HX/j2.jpg" alt="Black Contrast-Stitch Carpenter Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Contrast-Stitch Carpenter Pants</h3>
+    <p><span>&#8377;</span>1,299</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(32)"
+         data-description="A relaxed cargo style for daily outings. It matches white and black tops.&#10;Colour: Grey | Fit: Loose | Black drawstring, side flap pockets">
+    <img src="../HX/j3.jpg" alt="Grey Relaxed Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Grey Relaxed Cargo Pants</h3>
+    <p><span>&#8377;</span>1,199</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(33)"
+         data-description="Easy streetwear cargo pants that match most T-shirts and hoodies.&#10;Colour: Black | Fit: Loose | Elastic waist, drawstring, side flap pockets">
+    <img src="../HX/j4.jpg" alt="Black Drawstring Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Drawstring Cargo Pants</h3>
+    <p><span>&#8377;</span>1,299</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(34)"
+         data-description="Neat cargo pants for a clean casual look. Style them with a white or navy top.&#10;Colour: Light Beige | Fit: Straight leg | Button-flap side pockets">
+    <img src="../HX/j5.jpg" alt="Beige Straight Fit Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Beige Straight Fit Cargo Pants</h3>
+    <p><span>&#8377;</span>1,199</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(35)"
+         data-description="Warm-coloured cargo pants for a relaxed style. Pair them with a black or off-white top.&#10;Colour: Khaki Brown | Fit: Loose | Elastic waist, drawstring, side flap pockets">
+    <img src="../HX/j6.jpg" alt="Khaki Brown Drawstring Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Khaki Brown Drawstring Cargo Pants</h3>
+    <p><span>&#8377;</span>1,099</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(36)"
+         data-description="Grey cargo pants with a jogger-style finish. A relaxed match for hoodies and sneakers.&#10;Colour: Grey | Style: Jogger">
+    <img src="../HX/j7.jpg" alt="Grey Jogger-Style Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Grey Jogger-Style Cargo Pants</h3>
+    <p><span>&#8377;</span>1,199</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(37)"
+         data-description="Dark brown cargo pants with a loose streetwear shape. Style them with an off-white top.&#10;Colour: Dark Brown | Fit: Loose">
+    <img src="../HX/j8.jpg" alt="Dark Brown Loose Fit Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Dark Brown Loose Fit Cargo Pants</h3>
+    <p><span>&#8377;</span>1,299</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(38)"
+         data-description="Black cargo pants with a slimmer shape for a sharp casual look. Wear them with a fitted T-shirt or shirt.&#10;Colour: Black | Fit: Slim">
+    <img src="../HX/j9.jpg" alt="Black Slim Fit Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Black Slim Fit Cargo Pants</h3>
+    <p><span>&#8377;</span>1,199</p>
+    <button type="button">View Details</button>
+  </div>
+  <div class="product-card" onclick="openProduct(39)"
+         data-description="Military green cargo pants with a six-pocket design. Pair them with black for an easy outfit.&#10;Colour: Military Green | Style: Six-pocket">
+    <img src="../HX/j10.jpg" alt="Military Green Six-Pocket Cargo Pants">
+    <span class="wish-icon" role="button" tabindex="0" aria-label="Wishlist"
+          onclick="toggleWish(event, this)" onkeydown="wishKey(event, this)">
+      <i class="fa-regular fa-heart"></i>
+    </span>
+    <h3>Military Green Six-Pocket Cargo Pants</h3>
+    <p><span>&#8377;</span>1,299</p>
+    <button type="button">View Details</button>
+  </div>
+</section>
+
+  </div>
+
+    
+  </div>
+<!-- PRODUCT DETAILS POPUP -->
+
+<div id="product-modal" class="product-modal">
+
+    <div class="product-modal-box">
+
+        <button class="close-btn" onclick="closeProduct()">&#10007</button>
+
+        <img id="modal-image" src="" alt="Product">
+
+        <h2 id="modal-name"></h2>
+
+        <h3 id="modal-price"></h3>
+
+        <p id="modal-description"></p>
+
+        <label>Select Size</label>
+
+        <select id="product-size">
+            <option value="">Choose Size</option>
+            <option value="S">Small (S)</option>
+            <option value="M">Medium (M)</option>
+            <option value="L">Large (L)</option>
+            <option value="XL">Extra Large (XL)</option>
+        </select>
+
+        <label>Quantity</label>
+
+        <input type="number" id="quantity"
+               value="1" min="1" max="10">
+
+        <button class="add-btn" onclick="addToCart()">
+            Add to Cart
+        </button>
+
+    </div>
+</div>
+
+
+<!-- SHOPPING CART POPUP -->
+
+<div id="cart-popup" class="product-modal">
+
+    <div class="cart-box">
+
+        <div class="cart-header">
+            <h2>My Shopping Cart</h2>
+            <button onclick="closeCart()">&#10007</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <h3>Total: &#8377<span id="cart-total">0</span></h3>
+
+        <button class="add-btn"
+                onclick="openCustomerDetails()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+</div>
+
+
+<!-- CUSTOMER DETAILS POPUP -->
+
+<div id="customer-popup" class="product-modal">
+
+    <div class="customer-box">
+
+        <div class="cart-header">
+            <h2>Customer Details</h2>
+            <button type="button" onclick="closeCustomerDetails()">&#10007</button>
+        </div>
+
+        <form id="customer-form" novalidate>
+
+            <div class="form-field">
+                <label for="customer-name">Full Name *</label>
+                <input id="customer-name" type="text" placeholder="Enter your name" autocomplete="name" maxlength="60">
+                <small class="field-error" id="customer-name-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-phone">Mobile Number *</label>
+                <input id="customer-phone" type="tel" placeholder="10-digit mobile number" autocomplete="tel-national" inputmode="numeric" maxlength="10">
+                <small class="field-error" id="customer-phone-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-email">Email Address *</label>
+                <input id="customer-email" type="email" placeholder="Enter email" autocomplete="email" maxlength="80">
+                <small class="field-error" id="customer-email-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-house">House / Flat Number *</label>
+                <input id="customer-house" type="text" placeholder="House or flat number" autocomplete="address-line1" maxlength="60">
+                <small class="field-error" id="customer-house-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-street">Street / Area *</label>
+                <input id="customer-street" type="text" placeholder="Street or area" autocomplete="address-line2" maxlength="100">
+                <small class="field-error" id="customer-street-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-city">City *</label>
+                <input id="customer-city" type="text" placeholder="City" autocomplete="address-level2" maxlength="50">
+                <small class="field-error" id="customer-city-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-state">State *</label>
+                <select id="customer-state" autocomplete="address-level1"><option value="">Select State</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option></select>
+                <small class="field-error" id="customer-state-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="customer-pin">PIN Code *</label>
+                <input id="customer-pin" type="text" placeholder="6-digit PIN code" autocomplete="postal-code" inputmode="numeric" maxlength="6">
+                <small class="field-error" id="customer-pin-error"></small>
+            </div>
+            <div class="form-field">
+                <label for="payment-method">Payment Method *</label>
+                <select id="payment-method" ><option value="">Select Payment</option><option value="Cash on Delivery">Cash on Delivery</option><option value="Online Payment">Online Payment</option></select>
+                <small class="field-error" id="payment-method-error"></small>
+            </div>
+
+            <button type="submit" class="add-btn" id="Review-ord">Review Order</button>
+
+        </form>
+
+    </div>
+</div>
+
+
+<!-- ORDER CONFIRMATION POPUP (review before placing) -->
+
+<div id="confirm-popup" class="product-modal">
+    <div class="customer-box">
+        <div class="cart-header">
+            <h2>Confirm Your Order</h2>
+            <button type="button" onclick="closePopups()" aria-label="Close">&#10007</button>
+        </div>
+        <div id="confirm-details"></div>
+        <button type="button" class="add-btn" onclick="placeOrder()">Confirm Order</button>
+        <button type="button" class="back-btn" onclick="editDetails()">Edit Details</button>
+    </div>
+</div>
+
+
+<!-- ORDER SUCCESS POPUP -->
+
+<div id="success-popup" class="product-modal">
+    <div class="customer-box success-box">
+        <div class="success-tick">✓</div>
+        <h2>Order Successful!</h2>
+        <p>Your Order ID</p>
+        <p id="order-id"></p>
+        <div id="success-details"></div>
+        <p class="demo-note">Demo order: it has not been sent to the store, and no payment was taken.</p>
+        <button type="button" class="add-btn" onclick="closePopups()">Continue Shopping</button>
+    </div>
+</div>
+
+<!-- footer -->
+  <footer class="nexora-footer">
+    <div class="footer-container">
+      <!-- BRAND -->
+        <div class="footer-box">
+          <h2 class="footer-logo">NEXORA<sup>®</sup></h2>
+          <h4>MEN'S COLLECTION</h4>
+          <p>Redefine Your Style.Discover premium men's fashion designed for confidence and comfort.</p>
+        </div>
+      <!-- QUICK LINKS -->
+        <div class="footer-box">
+          <h3>QUICK LINKS</h3>
+          <a href="Home.html">Home</a>
+          <a href="Product.html">Products</a>
+          <a href="Home.html#about">ABout</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      <!-- CUSTOMER SERVICE -->
+        <div class="footer-box">
+          <h3>CUSTOMER CARE</h3>
+          <a href="#">Shipping Policy</a>
+          <a href="#">Return & Exchange</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">FAQs</a>
+        </div>
+      <!-- CONTACT -->
+        <div class="footer-box">
+          <h3>CONTACT US</h3>
+          <p>✉ support@nexora.com</p>
+          <p><span>&#9742</span> +91 XXXXX XXXXX</p>
+          <p>&#128205; India</p>
+          <h3 class="follow-heading">FOLLOW US</h3>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    <!-- NEWSLETTER -->
+     <div class="newsletter">
+      <h2>JOIN THE NEXORA CLUB</h2>
+      <p>Get updates about new arrivals,exclusive collections and special offers.</p>
+      <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+      <p id="newsletter-message"></p>
+    </div>
+  <!-- BOTTOM FOOTER -->
+   <div class="footer-bottom">
+    <p>&copy; 2026 NEXORA. All Rights Reserved.</p>
+    <p>Designed with Style & Elegance.</p>
+  </div>
+</footer>
+<script src="../JS/Script.js"></script>
+</body>
+</html>

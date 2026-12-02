@@ -1,0 +1,734 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin:0;
+    background:white;
+    color:black;
+    font-family:sans-serif;
+}
+a{
+    color:inherit;
+    text-decoration:none
+}
+
+/* LOGIN OVERLAY */
+
+.login-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    padding: 15px;
+}
+
+.login-overlay.show {
+    display: flex;
+}
+
+/* LOGIN BOX */
+
+.login-box {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    background: #fff;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.login-box h2 {
+    color: #c9a96e;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+.login-subtitle {
+    color: #777;
+    font-size: 13px;
+}
+
+.login-box h3 {
+    color: black;
+    margin: 25px 0;
+}
+
+.close-login {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border:none;
+    background: black;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    width: 40px;
+    height: 40px;
+}
+
+.login-box input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background: #171815;
+    color: white;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 2px;
+    border-radius: 5px;
+}
+
+.login-btn:hover {
+    background: #c9a96e;
+}
+
+.signup-text {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.signup-text a {
+    color: #b18b4a;
+    font-weight: bold;
+    text-decoration: none;
+}
+/*BRAND LOGO*/
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo span{
+    color: #d7b98b;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+.logo img{
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+.brand img{
+    width: 58px;
+    height: 58px;
+    background: white;
+    object-fit: contain;
+    border-radius: 4px;
+}
+.Brand-name h2{
+    color: #D6B77A;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+.Brand-name span{
+    color: #bbbbbb;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+}
+/*ANNOUNCEMENT*/
+.announcement{
+    height:31px;
+    background:black;
+    color:whitesmoke;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    font-size:9px;
+    letter-spacing:1.5px;
+    font-weight:700
+}
+.announcement span{
+    color:#c8f169
+}
+.navbar{
+    width: 100%;
+    min-height: 90px;
+    padding: 15px 5%;
+    background: #111111;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+/* NAVIGATION */
+.navbar nav{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+.navbar nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial,sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+.navbar nav a:hover{
+    color: #D6B77A;
+}
+.nav-btn{
+    color: #151515;
+    background: #d7b98b;
+    padding: 12px 22px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.nav-btn:hover{
+    background: #cfad79;
+}
+/*HEADER ICONS*/
+.header-icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    float: right;
+}
+.header-icons a{
+    color: white;
+    font-size: 23px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.header-icons a:hover{
+    color: #D6B77A;
+}
+.header-main{
+    min-height: 95px;
+    padding: 12px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* CART */
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.cart-header button {
+    border-color: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: black;
+}
+.cart-header button:hover{
+    background: #b18b1d;
+    color: #080808;
+}
+.cart-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+.cart-item img {
+    width: 85px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.cart-details {
+    flex: 1;
+}
+#cart-link { position: relative; }
+#cart-count {
+    position: absolute;
+    top: -9px;
+    right: -11px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    border-radius: 9px;
+    background: #d7b98b;
+    color: #111;
+    font: bold 11px/18px Arial, sans-serif;
+    text-align: center;
+}
+/* HERO */
+
+.hero {
+    height: 580px;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.55),
+            rgba(0,0,0,0.60)
+        ),
+        url("../HX/backcover.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 850px;
+}
+
+.subtitle {
+    color: #d7b98b;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background: #d7b98b;
+    color: #151515;
+    padding: 16px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+/* BRAND SECTION */
+
+.brand-section {
+    background: #242020;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.brand-section h2 {
+    font-size: 42px;
+    letter-spacing: 10px;
+    color: #d7b98b;
+}
+
+.brand-section h3 {
+    margin-top: 18px;
+    letter-spacing: 3px;
+}
+
+.brand-section p {
+    margin-top: 15px;
+    color: #ccc;
+}
+
+/* CATEGORIES */
+
+.categories {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.categories h2,
+.about h2 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.section-text {
+    color: #777;
+    margin: 15px 0 40px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    position: relative;
+    height: 330px;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+    background: #222;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.08);
+    opacity: 0.75;
+}
+
+.category-card h3 {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 3px;
+    text-shadow: 0 2px 8px black;
+}
+
+.all-btn {
+    display: inline-block;
+    margin-top: 40px;
+    background: #171717;
+    color: white;
+    padding: 16px 30px;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+/* ABOUT */
+
+.about {
+    background: #e9e3d9;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 25px auto 0;
+    line-height: 1.9;
+    color: #555;
+}
+/* NEXORA FOOTER */
+
+.nexora-footer {
+    background: #111111;
+    color: #ffffff;
+    padding: 55px 7% 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* FOOTER COLUMNS */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.2fr 1.3fr;
+    gap: 35px;
+    padding-bottom: 45px;
+}
+
+.footer-box h3 {
+    color: #D7B98B;
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+.footer-logo {
+    color: #D7B98B;
+    font-size: 29px;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+.footer-logo sup {
+    font-size: 11px;
+}
+
+.footer-box h4 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.footer-box p {
+    color: #bbbbbb;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 10px;
+}
+
+.footer-box a {
+    display: block;
+    color: #bbbbbb;
+    font-size: 13px;
+    text-decoration: none;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #D7B98B;
+    padding-left: 5px;
+}
+
+/* SOCIAL ICONS */
+
+.follow-heading {
+    margin-top: 22px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #D7B98B;
+    color: #D7B98B;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+
+.social-icons a:hover {
+    background: #D7B98B;
+    color: #111111;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    border-top: 1px solid #383838;
+    border-bottom: 1px solid #383838;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.newsletter h2 {
+    color: #D7B98B;
+    letter-spacing: 3px;
+    font-size: 22px;
+}
+
+.newsletter p {
+    color: #bbbbbb;
+    font-size: 13px;
+    margin: 15px 0;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 480px;
+    margin: 20px auto 0;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.newsletter button {
+    padding: 14px 20px;
+    background: #D7B98B;
+    color: #111111;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.newsletter button:hover {
+    background: #cfad79;
+}
+
+#newsletter-message {
+    color: #D7B98B;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 25px;
+    color: #888888;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+
+}
+
+@media(max-width: 500px) {
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 18px;
+    }
+
+    .footer-logo {
+        font-size: 23px;
+    }
+
+    .newsletter h2 {
+        font-size: 18px;
+    }
+
+    .newsletter form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+/* =====================================================
+   PHONE AND TABLET LAYOUT (keep this at the bottom)
+   ===================================================== */
+@media (max-width: 900px) {
+    img { max-width: 100%; }
+
+    /* top banner */
+    .announcement {
+        height: auto;
+        min-height: 31px;
+        flex-wrap: wrap;
+        gap: 3px 10px;
+        padding: 7px 12px;
+        text-align: center;
+    }
+
+    /* header: logo and icons on top, menu below */
+    .navbar {
+        flex-wrap: wrap;
+        min-height: 0;
+        padding: 12px 14px 0;
+        gap: 8px;
+    }
+    .logo { order: 1; gap: 8px; min-width: 0; }
+    .logo img { width: 42px; height: 42px; }
+    .Brand-name h2 { font-size: 19px; letter-spacing: 2px; white-space: nowrap; }
+    .Brand-name span { display: block; font-size: 10px; letter-spacing: 1px; }
+    .header-icons { order: 2; margin-left: auto; gap: 18px; padding-right: 8px; }
+    .header-icons a { font-size: 20px; padding: 6px 0; }
+    .nav-btn { display: none; }
+
+    .navbar nav.header-main {
+        order: 3;
+        width: 100%;
+        min-height: 0;
+        padding: 0;
+        gap: 4px;
+        justify-content: space-between;
+        border-top: 1px solid #333;
+    }
+    .navbar nav.header-main a {
+        padding: 13px 2px;
+        font-size: 13px;
+        letter-spacing: 0;
+        white-space: nowrap;
+    }
+
+    /* footer */
+    .nexora-footer { margin-top: 20px; padding: 35px 20px 20px; }
+    .footer-container { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; }
+    .footer-box { min-width: 0; overflow-wrap: anywhere; }
+
+    /* newsletter (16px stops iPhones zooming in when typing) */
+    .newsletter input { font-size: 16px; }
+    .footer-logo { text-align: left; }
+    .nexora-footer { margin-top: 0; }
+    .footer-box .info-item { gap: 6px; margin-bottom: 10px; }
+    .footer-box .info-item span { font-size: 13px; }
+}
+
+@media (max-width: 600px) {
+    .newsletter form { flex-direction: column; gap: 10px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+
+    /* top picture and text */
+    .hero { height: auto; min-height: 460px; padding: 55px 18px;background-position: 70% top; }
+    .subtitle { font-size: 11px; letter-spacing: 3px; margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(25px, 8vw, 36px); letter-spacing: 1px; }
+    .hero-text { font-size: 15px; line-height: 1.7; margin-bottom: 26px; }
+    .explore-btn { padding: 14px 20px; font-size: 13px; letter-spacing: 1px; }
+
+    .brand-section { padding: 38px 16px; }
+    .brand-section h2 { font-size: 30px; letter-spacing: 6px; }
+    .brand-section h3 { font-size: 15px; letter-spacing: 2px; }
+
+    /* two categories per row */
+    .categories { padding: 45px 12px; }
+    .categories h2, .about h2 { font-size: 22px; letter-spacing: 2px; }
+    .section-text { margin: 10px 0 25px; }
+    .category-container { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .category-card { height: auto; aspect-ratio: 3 / 4; }
+    .category-card h3 { bottom: 14px; font-size: 14px; letter-spacing: 1.5px; }
+    .all-btn { margin-top: 25px; padding: 14px 20px; font-size: 13px; }
+
+    .about { padding: 45px 18px; }
+}
