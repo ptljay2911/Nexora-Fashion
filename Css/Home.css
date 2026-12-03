@@ -211,6 +211,9 @@ a{
 .nav-btn:hover{
     background: #cfad79;
 }
+.navbar img{
+    background: none;
+}
 /*HEADER ICONS*/
 .header-icons{
     display: flex;
