@@ -128,6 +128,7 @@ a{
     height: 55px;
     object-fit: contain;
     border-radius: 5px;
+    background: none;
 }
 
 .brand{
